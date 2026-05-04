@@ -1,4 +1,4 @@
-# High-performance concurrent API load testing tool simulating real-world traffic patterns with parallel execution and latency analytic
+# A Python-based tool for testing API performance under parallel load, measuring response times and success rates.
 
 ## Overview
 Simple tool to test API performance under load using parallel requests.
