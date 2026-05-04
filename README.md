@@ -1,4 +1,4 @@
-# SAP API Stress Tester
+# High-performance concurrent API load testing tool simulating real-world traffic patterns with parallel execution and latency analytic
 
 ## Overview
 Simple tool to test API performance under load using parallel requests.
