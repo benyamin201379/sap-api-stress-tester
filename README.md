@@ -3,6 +3,23 @@
 ## Overview
 Simple tool to test API performance under load using parallel requests.
 
+## 🏗️ Architecture
+
+```mermaid
+flowchart TD
+    A[Stress Test Client] -->|parallel HTTP requests| B[FastAPI Backend]
+    B --> C[Prediction Logic]
+    C --> B
+    B -->|JSON response| A
+```
+
+### 🔍 How it works
+
+- The stress test client sends multiple parallel requests to the API
+- The FastAPI backend processes each request
+- A simple rule-based logic classifies the input
+- Response times and success rates are measured
+
 ## Features
 - Sends 50 parallel requests
 - Measures response time
